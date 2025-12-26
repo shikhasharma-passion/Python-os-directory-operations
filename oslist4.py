@@ -1,0 +1,9 @@
+import os
+
+# will print all folders one by one 
+folders = os.listdir("data")
+
+print(folders)
+
+for folder in folders:
+    print(folder)
